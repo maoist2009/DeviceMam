@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!-- General -->
+    <string name="app_name" translatable="false">Dhizuku</string>
+    <string name="permission_description">Use Dhizuku\'s API</string>
+
+    <!-- Agreement -->
+    <string name="agreement_title">Policy</string>
+    <string name="agreement_text">Here is our user policy. Please read and agree to it. %1$s, %2$s This message won\'t show up again after you agree.</string>
+    <string name="agreement_terms">Terms of Use</string>
+    <string name="agreement_privacy">Privacy Policy</string>
+    <string name="link_read_help">read the help</string>
+    <string name="agree_text">Agree</string>
+
+    <!-- Common -->
+    <string name="copy">Copy</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">OK</string>
+    <string name="retry">Retry</string>
+    <string name="finish">Finish</string>
+
+    <!-- Home - Status -->
+    <string name="home_status_owner_granted">You are %1$s!!!</string>
+    <string name="home_status_owner_transferred">%1$s has been transferred!!!</string>
+    <string name="home_status_owner_denied">Waiting for activation</string>
+
+    <!-- Home - Application Management -->
+    <string name="home_app_management_title">Application Management</string>
+    <string name="home_app_management_dsp">Apps that have requested or declared Dhizuku will appear here.</string>
+
+    <!-- Home - Dhizuku -->
+    <string name="home_dhizuku_title">Activation by Dhizuku</string>
+    <string name="home_dhizuku_dsp">This feature allows ownership to be transferred to other apps.</string>
+
+    <!-- Home - Shizuku -->
+    <string name="home_shizuku_title">Activation by Shizuku</string>
+    <string name="home_shizuku_dsp">With Shizuku, you have the ability to run ADB commands without the need for a computer. Please %1$s.</string>
+
+    <!-- Home - ADB -->
+    <string name="home_adb_title">Activation by ADB</string>
+    <string name="home_adb_dsp">Through ADB (USB debugging), you can execute some privileged commands. Please %1$s.</string>
+    <string name="home_adb_btn_view_command">View command</string>
+
+    <!-- Home - Shutdown -->
+    <string name="home_shutdown_title">Shutdown</string>
+    <string name="home_shutdown_dsp">The system cannot shut down Dhizuku unless Dhizuku does so voluntarily.</string>
+
+    <!-- Home - Deactivate -->
+    <string name="home_deactivate_title">Deactivate</string>
+    <string name="home_deactivate_dsp">Are you sure you want to deactivate?</string>
+
+    <!-- Owner -->
+    <string name="confirm_device_owner">Device Owner</string>
+    <string name="confirm_profile_owner">Profile Owner</string>
+    <string name="profile_owner_warning_title">Warning</string>
+    <string name="profile_owner_warning_dsp">This is a change that should only be made by users who understand its implications. The developers of Dhizuku cannot guarantee anything about unexpected behavior caused by this mode change.</string>
+
+    <!-- Donate -->
+    <string name="donate">Donate</string>
+    <string name="donate_hide_action">Hide</string>
+    <string name="donate_hide_confirm_title">Hide Donate Button</string>
+    <string name="donate_hide_confirm_dsp">This cannot be undone from within the app. Are you sure you want to permanently hide the donate button?</string>
+
+    <!-- Permission request -->
+    <string name="request_permission_text">Allow <b>%1$s</b> to access Dhizuku?</string>
+    <string name="agree">Grant</string>
+    <string name="refuse">Deny</string>
+    <string name="block_app">Block App</string>
+    <string name="app_blocked_notice">This app is blocked and cannot access Dhizuku</string>
+    <string name="unblock_app">Unblock App</string>
+    <string name="auto_deny_in">Auto-deny in</string>
+    <string name="auto_deny_in_seconds">Auto-deny in %d seconds</string>
+    <string name="denying_access">Denying access…</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="settings_desc">Configure Dhizuku behavior</string>
+    <string name="enable_dhizuku">Enable Dhizuku</string>
+    <string name="enable_dhizuku_desc">Allow apps to use Dhizuku services</string>
+    <string name="whitelist_mode">Whitelist Mode</string>
+    <string name="whitelist_mode_desc">Only allow pre-approved apps to use Dhizuku</string>
+    <string name="allow_ownership_changes">Allow ownership changes</string>
+    <string name="allow_ownership_changes_desc">Allow clients to change ownership (transfer or clear).\nThis is a security risk.</string>
+    <string name="ownership_change_blocked">Ownership changes are disabled by Dhizuku</string>
+    <string name="biometric_protection">Biometric protection</string>
+    <string name="biometric_protection_desc">Require biometrics or the device credential to open Dhizuku and to grant access to apps.\nIf the credential is unavailable, Dhizuku stays accessible so you are not locked out.</string>
+    <string name="biometric_title">Unlock Dhizuku</string>
+    <string name="biometric_subtitle">Authenticate to continue</string>
+    <string name="biometric_consent_text">If you lose access to your biometrics or device credential after enabling this, you will no longer be able to open Dhizuku.\nDhizuku cannot recover the credential for you. Clearing app data or resetting the device may be required.\n\nYou enable this entirely at your own risk. Continue?</string>
+    <string name="biometric_unavailable">No biometric or device credential is set up.\nSet a screen lock in system settings to use this feature.</string>
+    <string name="hide_daemon_notification">Hide daemon notification</string>
+    <string name="hide_daemon_notification_desc">Run without the persistent notification.\nAndroid may stop the service in the background, and Dhizuku may become unresponsive until it restarts.</string>
+
+    <!-- Service -->
+    <string name="daemon_service_notification_title">Dhizuku Daemon</string>
+    <string name="daemon_service_notification_text">This is a Dhizuku notification to ensure service availability at any time.</string>
+
+    <!-- OSS Licenses -->
+    <string name="oss_licenses">Open source licenses</string>
+    <string name="search">Search</string>
+    <string name="used_by">Used by: %1$s</string>
+</resources>

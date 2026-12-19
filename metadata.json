@@ -1,0 +1,6 @@
+{
+  "name": "WorkGuard EMM",
+  "description": "企业移动设备安全管理与合规管控系统 (Enterprise Mobility Management & Secure Access Gateway)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

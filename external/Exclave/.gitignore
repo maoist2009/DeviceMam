@@ -1,0 +1,13 @@
+*.aar
+*.jar
+.gradle
+.idea
+.kotlin
+.DS_Store
+build/
+local.properties
+/app/libs/
+/app/src/main/assets/exclave-core/*.dat
+jniLibs/
+go.work
+go.work.sum
